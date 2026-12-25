@@ -1,0 +1,9 @@
+ATTIVARE CASA CITERA (le chiavi sono gia' in config.js)
+
+1. Supabase > SQL Editor: incolla schema.sql e premi Run.
+2. Authentication: disattiva le nuove registrazioni.
+3. Authentication > Users > Add user: crea la tua email e password (conferma automatica).
+4. SQL Editor (metti la tua email):
+   insert into public.staff select id from auth.users where email = 'nome@esempio.it';
+5. Carica TUTTA la cartella su Netlify o Vercel.
+6. Apri /admin.html, entra e premi "Importa i contenuti".

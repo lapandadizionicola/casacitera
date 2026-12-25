@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Casa Citera</title>
+<meta name="claude:search" content="Sito di Casa Citera su orto, campagna e ricette della nonna, con foto, ricette con dosi automatiche e timer, lista della spesa e guida alle semine.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet"><link rel="stylesheet" href="stile.css">
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff6e0f0;backdrop-filter:blur(10px);border-bottom:1px solid var(--riga)}
+header .w{display:flex;gap:12px;align-items:center;padding-top:8px;padding-bottom:8px}header img{height:54px;display:block}
+nav{display:flex;gap:4px;overflow-x:auto;min-width:0;padding:3px}nav a{white-space:nowrap;text-decoration:none;color:var(--legno);padding:6px 14px;border-radius:30px}nav a[aria-current]{background:var(--verde);color:#fff}
+.hero{position:relative;overflow:hidden;border-radius:32px;margin-top:18px;background:linear-gradient(160deg,#bfe4ee,#ffeab0 70%,#d9e7a6);padding:26px 18px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.hero .txt{text-align:center;position:relative;z-index:2}.hero .txt img{width:min(100%,400px);animation:dondola 5s ease-in-out infinite alternate}@keyframes dondola{to{transform:translateY(-10px) rotate(1deg)}}
+.pola{display:flex;justify-content:center;position:relative;z-index:2}.pola img{width:52%;aspect-ratio:3/4;object-fit:cover;border:8px solid #fff;border-bottom-width:28px;border-radius:6px;box-shadow:0 16px 30px #5a2f1640;transform:rotate(-5deg);transition:transform .3s}.pola img+img{margin-left:-6%;margin-top:34px;transform:rotate(5deg)}.pola img:hover{transform:scale(1.05);z-index:2}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.cade{position:absolute;top:-30px;color:#fff;animation:cade linear infinite;pointer-events:none}@keyframes cade{to{transform:translate(60px,1100px) rotate(300deg)}}
+.cover{width:100%;height:260px;object-fit:cover;border-radius:16px;display:block;margin-bottom:12px}.cover.vuota{display:grid;place-items:center;font-size:4rem;background:linear-gradient(140deg,#ffe29a,#cfe08f)}
+.consiglio{background:var(--verde);color:#fff;border-radius:26px;padding:28px;margin-top:40px;font:500 1.4rem var(--t)}
+.galleria{columns:3 240px;column-gap:16px}.galleria button{border:0;padding:0;background:none;width:100%;margin-bottom:16px;break-inside:avoid;cursor:zoom-in}.galleria img{width:100%;display:block;border-radius:18px;transition:transform .3s}.galleria button:hover img{transform:scale(1.03)}
+.sicurezza{border:3px solid var(--rosa);border-radius:18px;padding:16px 22px;background:var(--carta);margin-bottom:22px}
+.velo{position:fixed;inset:0;z-index:20;background:#3a1d0cf5;color:#fff;overflow:auto;padding:22px;display:grid;place-content:center;text-align:center}
+.velo img{max-width:100%;max-height:78vh;border-radius:14px}#testo{font:500 clamp(1.5rem,5vw,2.4rem)/1.35 var(--t);max-width:26ch}#tempo{font:700 4rem var(--t);color:var(--sole);font-variant-numeric:tabular-nums}.velo .row{justify-content:center}
+.stella{float:right;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--rosa)}
+footer{margin-top:60px;background:var(--legno);color:var(--crema);padding:30px 0}footer a{color:var(--sole);margin-right:16px}
+header{background:color-mix(in srgb,var(--crema) 88%,transparent);top:10px;max-width:1100px;margin:10px auto 0;border:1px solid var(--riga);border-radius:40px;box-shadow:0 8px 30px #0000000f;width:calc(100% - 24px)}
+.hero{background:var(--cielo);min-height:520px;border-radius:40px;box-shadow:inset 0 0 0 1px #fff8}
+.augurio{font:700 clamp(1.4rem,4.5vw,2.2rem) var(--t);color:var(--rosa);text-align:center;margin:18px 0 0}
+#festone{height:34px;margin-top:8px;overflow:hidden;white-space:nowrap;text-align:center;font-size:22px;letter-spacing:14px}#festone span{display:inline-block;animation:oscilla 2s ease-in-out infinite alternate}#festone span:nth-child(even){animation-delay:-1s}@keyframes oscilla{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.nastro{overflow:hidden;margin-top:26px;border-radius:24px}.nastro div{display:flex;gap:14px;width:max-content;animation:scorre 40s linear infinite}.nastro:hover div{animation-play-state:paused}.nastro img{width:220px;height:170px;object-fit:cover;border-radius:20px}@keyframes scorre{to{transform:translateX(calc(-50% - 7px))}}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}.bento a{background:var(--carta);border:1px solid var(--riga);border-radius:28px;padding:20px;text-decoration:none;color:var(--legno);font:700 1.3rem var(--t);transition:transform .25s,background .25s,color .25s}.bento a:hover{transform:translateY(-6px);background:var(--verde);color:#fff}.bento b{display:block;font-size:2.4rem}.bento small{display:block;font:400 .9rem "Nunito Sans",sans-serif}
+.tavola{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;margin-top:40px;background:var(--verde);color:#fff;border-radius:36px;overflow:hidden}.tavola img{width:100%;height:420px;object-fit:cover;object-position:center 65%}.tavola div{padding:30px}.tavola h2{margin:0 0 10px;font-size:2.2rem}
+@supports (animation-timeline:view()){.bento a,.tavola{animation:sale linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}@keyframes sale{from{translate:0 34px;scale:.97}}
+#basso{display:none}#prova{display:block;margin:12px auto 0}#prova[hidden]{display:none}#slogan{display:table;margin:10px auto 16px;background:#fffdf7e6;border-radius:20px;padding:10px 16px}
+@media(max-width:760px){.bento{grid-template-columns:1fr 1fr}.tavola{grid-template-columns:1fr}.tavola img{height:300px}.hero{min-height:0}
+#basso{display:flex;position:fixed;left:12px;right:12px;bottom:10px;z-index:8;justify-content:space-around;background:var(--carta);border:1px solid var(--riga);border-radius:30px;padding:6px;box-shadow:0 10px 30px #0002}#basso a{text-decoration:none;color:var(--legno);text-align:center;font-size:1.3rem}#basso span{display:block;font-size:.75rem}
+footer{padding-bottom:110px}}
+</style></head><body>
+<header><div class="w"><a href="#home"><img src="logo.png" alt="Casa Citera, home"></a><nav id="menu" aria-label="Sezioni"></nav></div></header>
+<div id="festone" aria-hidden="true"></div><main class="w"><p class="augurio" id="augurio"></p><select id="prova" aria-label="Prova un tema" hidden></select><p class="note" id="avviso"></p>
+<section data-p="home"><div class="hero" id="hero"><div class="txt"><h1 style="margin:0"><img src="logo.png" alt="Casa Citera"></h1><p id="slogan"></p><a class="btn" href="#ricette" id="pulsante"></a></div><div class="pola" id="pola"></div></div>
+<div class="nastro" id="nastro" aria-hidden="true"></div>
+<div class="bento"><a href="#ricette"><b>🍝</b>Ricette<small>Cucina con noi</small></a><a href="#orto"><b>🌱</b>Orto<small>Cosa seminare</small></a><a href="#video"><b>🎬</b>Video<small>Dal nostro TikTok</small></a><a href="#album"><b>📷</b>Album<small>La nostra vita</small></a></div>
+<div class="tavola" id="tavola"></div>
+<div id="h-news"><h2>Ultime notizie</h2><div class="grid" id="news3"></div></div>
+<h2 id="h-mese"></h2><div class="grid" id="mese"></div><div class="consiglio">👵 Il consiglio di oggi<br><em id="oggi"></em></div>
+<h2>Ricette da provare</h2><div class="grid" id="ultime"></div></section>
+<section data-p="notizie" hidden><h1>Notizie</h1><div class="grid" id="news"></div></section>
+<section data-p="video" hidden><h1>Dal nostro TikTok</h1><div class="row" id="temi"></div><div class="grid" id="vid"></div></section>
+<section data-p="ricette" hidden><h1>Le ricette della nonna</h1><div class="row"><input id="q" type="search" placeholder="Cerca ricetta o ingrediente" aria-label="Cerca"><select id="cat" aria-label="Categoria"><option value="">Tutte</option><option>Pasta</option><option>Pane</option><option>Dolci</option><option>Piatti</option></select><label>Persone <input id="persone" type="number" min="1" max="20" value="4" style="width:84px"></label><label><input id="solo" type="checkbox"> Preferite</label></div><div class="grid" id="lista"></div>
+<h2>Lista della spesa</h2><div class="card"><ul id="spesa"></ul><div class="row"><button class="btn" id="copia">Copia</button><button class="btn alt" id="svuota">Svuota</button><span id="esito" role="status"></span></div></div></section>
+<section data-p="orto" hidden><h1>Cosa semino adesso?</h1><div class="row"><select id="m" aria-label="Mese"></select></div><div class="grid" id="semine"></div><p class="note">Indicazioni generali: variano con zona e clima.</p>
+<h2>Il mio diario dell'orto</h2><form class="card" id="diario"><div class="row"><input id="nota" required placeholder="Es. piantato l'aglio" aria-label="Nota"><button class="btn">Aggiungi</button></div><ul id="note"></ul><span class="note">Le note restano in questo browser.</span></form></section>
+<section data-p="campagna" hidden><h1>Vita in campagna</h1><div class="grid" id="vita"></div></section>
+<section data-p="album" hidden><h1>L'album di Casa Citera</h1><div class="galleria" id="gal"></div></section>
+<section data-p="segreti" hidden><h1>I segreti di una volta</h1><div class="sicurezza"><h3>Conserve e sottoli: prima la sicurezza</h3><ul><li>Il botulino non sempre cambia odore, colore o sapore.</li><li>Verdure, mani e attrezzi puliti; barattoli integri e tappi nuovi.</li><li>Le verdure sott'olio vanno prima acidificate in acqua e aceto. L'olio da solo non conserva.</li><li>La bollitura dei barattoli non distrugge le spore: serve un contenuto acido (pH sotto 4,6).</li><li>Tappo gonfio o dubbio: buttare senza assaggiare.</li><li>Per dosi e tempi seguire le linee guida dell'Istituto Superiore di Sanità.</li></ul></div><div class="grid" id="segr"></div></section>
+<section data-p="chi" hidden><h1>Chi siamo</h1><div class="card" id="chi"></div></section></main>
+<div class="velo" id="cuoco" role="dialog" aria-modal="true" aria-label="Modalità in cucina" hidden><div><h2 id="titolo"></h2><span id="passo"></span><p id="testo"></p><div id="tempo"></div><div class="row"><button class="btn" id="avvia">Avvia timer</button></div><div class="row"><button class="btn alt" id="prima">Indietro</button><button class="btn alt" id="dopo">Avanti</button><button class="btn" id="chiudi">Chiudi</button></div></div></div>
+<div class="velo" id="zoom" role="dialog" aria-label="Foto ingrandita" hidden><div><img id="zimg" alt=""><p id="zdid"></p><button class="btn">Chiudi</button></div></div>
+<nav id="basso" aria-label="Scorciatoie"><a href="#home">🏡<span>Casa</span></a><a href="#ricette">🍝<span>Ricette</span></a><a href="#orto">🌱<span>Orto</span></a><a href="#album">📷<span>Album</span></a></nav>
+<footer><div class="w">Casa Citera<br><span id="link"></span></div></footer>
+<script src="config.js"></script><script src="dati.js"></script><script src="temi.js"></script><script src="app.js"></script></body></html>

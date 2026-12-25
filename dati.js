@@ -1,0 +1,16 @@
+// Contenuti di partenza: dalla dashboard si importano e poi si modificano.
+const F = n => "foto/" + n + ".jpg";
+const DEFAULT = {
+impostazioni:[{slogan:"La vita semplice, i sapori autentici e le tradizioni di una volta.",pulsante:"Entra in cucina",avviso:"Bozza: ricette e consigli sono esempi da sostituire con quelli di Casa Citera.",copertina1:F("nonna-cesto"),copertina2:F("nonno-cesto"),tiktok:"",email:"",chisiamo:"Qui andrà la storia di Casa Citera, raccontata con le vostre parole.",animazioni:"Sì",tema:"Automatico",tavolaFoto:F("pasta"),tavolaTitolo:"Dalla nostra tavola",tavolaTesto:"La pasta fatta in casa, col sugo e una spolverata di formaggio.",nascondi:""}],
+ricette:[
+{titolo:"Tagliatelle fatte in casa",categoria:"Pasta",foto:"",ingredienti:"400 | g | farina\n4 | | uova",passi:"Fai la fontana, rompi le uova al centro e impasta finché è liscio. | 10\nCopri l'impasto e lascialo riposare. | 30\nTira la sfoglia, arrotola e taglia.\nCuoci in abbondante acqua salata. | 3"},
+{titolo:"Pane di casa",categoria:"Pane",foto:"",ingredienti:"500 | g | farina\n325 | ml | acqua\n4 | g | lievito secco\n10 | g | sale",passi:"Impasta farina, acqua e lievito, poi aggiungi il sale. | 10\nLascia raddoppiare al coperto. | 120\nDai la forma e fai lievitare ancora. | 60\nCuoci in forno a 220 °C. | 35"},
+{titolo:"Crostata di confettura",categoria:"Dolci",foto:"",ingredienti:"300 | g | farina\n150 | g | burro\n100 | g | zucchero\n2 | | uova\n300 | g | confettura",passi:"Impasta in fretta farina, burro, zucchero e uova.\nFai riposare la frolla in frigo. | 30\nStendi, farcisci e decora con le strisce.\nCuoci a 180 °C. | 32"}],
+notizie:[],
+video:[{titolo:"Il raccolto nel cesto",tema:"Orto",link:"",foto:F("nonno-cesto")},{titolo:"I peperoni di casa",tema:"Orto",link:"",foto:F("nonna-peperoni")},{titolo:"La sfoglia a mano",tema:"Cucina",link:"",foto:""}],
+foto:[["nonna-cesto","Il cesto dell'orto"],["nonno-cesto","Il raccolto di oggi"],["nonna-lattuga","Tra la lattuga"],["nonna-peperoni","Si colgono i peperoni"],["nonna-raccolto","Appena colti"],["pasta","La pasta fatta in casa"]].map(([f,d])=>({foto:F(f),didascalia:d})),
+campagna:[{titolo:"La mattina nell'orto",testo:"Si raccoglie quello che è pronto, con calma.",foto:F("nonna-lattuga")},{titolo:"Il cesto pieno",testo:"La soddisfazione di portare a tavola ciò che si è coltivato.",foto:F("nonno-cesto")},{titolo:"Appena colti",testo:"Dalla pianta alla cucina.",foto:F("nonna-raccolto")}],
+segreti:[{titolo:"La passata",testo:"Pomodori maturi e sani, lavorati in giornata. Qui andrà il metodo di casa.",foto:""}],
+consigli:["Il pane di ieri è la zuppa di domani.","Assaggia prima di salare.","Ogni frutto ha la sua stagione.","Sugo buono, fuoco piano.","Chi semina con pazienza raccoglie con gioia."].map(testo=>({testo})),
+orto:[["Pomodori","🍅","2,3","7,8,9"],["Zucchine","🥒","4,5,6","6,7,8,9"],["Peperoni","🫑","2,3","7,8,9,10"],["Lattuga","🥬","3,4,5,8,9","5,6,7,10,11"],["Carote","🥕","3,4,5,6,7","6,7,8,9,10,11"],["Fave","🫘","10,11","4,5,6"],["Spinaci","🌿","3,9,10","5,11,12"],["Zucca","🎃","4,5","9,10"],["Cavoli","🥦","6,7","11,12,1,2"],["Aglio","🧄","11,12","6,7"]].map(([nome,emoji,semina,raccolta])=>({nome,emoji,semina,raccolta}))
+};

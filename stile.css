@@ -1,0 +1,11 @@
+:root{--crema:#fff6e0;--carta:#fffdf7;--verde:#3f7a2e;--azzurro:#1f87a8;--rosa:#c73866;--sole:#ffc42e;--legno:#5a2f16;--riga:#f3dfb0;--t:Fredoka,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--crema);color:var(--legno);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:var(--t);line-height:1.15;margin:0 0 .5em;text-wrap:balance}h1{font-size:clamp(2.1rem,6vw,3.2rem);margin-top:28px}h2{margin-top:46px;font-size:1.8rem}
+.w{max-width:1100px;margin:auto;padding:0 18px}[hidden]{display:none!important}:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+button,input,select,textarea{font:inherit;color:inherit}input,select,textarea{border:1px solid var(--riga);background:var(--carta);border-radius:12px;padding:10px 12px;max-width:100%}
+.btn{display:inline-block;border:0;border-radius:30px;background:var(--rosa);color:#fff;padding:10px 20px;font-weight:700;cursor:pointer;text-decoration:none;transition:transform .2s}.btn:hover{transform:translateY(-2px)}.btn.alt{background:var(--riga);color:var(--legno)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}.note{font-size:.85rem;opacity:.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px;align-items:start}
+.card{background:var(--carta);border:1px solid var(--riga);border-radius:22px;padding:18px;min-width:0;transition:transform .25s,box-shadow .25s;animation:su .6s ease both}.card:hover{transform:translateY(-5px);box-shadow:0 16px 30px #5a2f1621}
+@keyframes su{from{transform:translateY(20px);opacity:.3}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

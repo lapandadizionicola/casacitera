@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Casa Citera · Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet"><link rel="stylesheet" href="stile.css">
+<style>#login{max-width:380px;margin:40px auto;display:grid;gap:12px;text-align:center}#login img{width:220px;margin:auto}
+#area{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;padding-top:20px}#tab{display:flex;flex-direction:column;gap:6px;align-self:start;position:sticky;top:12px}#tab button{text-align:left}
+@media(max-width:760px){#area{grid-template-columns:1fr}#tab{flex-direction:row;overflow-x:auto;position:static}#tab button{white-space:nowrap;flex:none}}
+#form label{display:block;margin-bottom:12px;font-weight:700}#form input:not([type=checkbox]),#form select,#form textarea{display:block;width:100%;font-weight:400}#form textarea{min-height:120px}
+.voce{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:10px;padding:12px}.voce b{flex:1;min-width:140px;overflow-wrap:anywhere}.voce img,.ante{width:64px;height:64px;object-fit:cover;border-radius:10px}
+#msg{position:fixed;bottom:14px;left:14px;right:14px;margin:auto;max-width:520px;background:var(--verde);color:#fff;border-radius:14px;padding:12px 18px;z-index:9;text-align:center}#msg:empty{display:none}</style></head><body>
+<main class="w">
+<form id="login" class="card"><img src="logo.png" alt="Casa Citera"><h2 style="margin:0">Area staff</h2><input id="email" type="email" placeholder="Email" autocomplete="username" required><input id="pw" type="password" placeholder="Password" autocomplete="current-password" required><button class="btn">Entra</button></form>
+<div id="area" hidden><nav id="tab"></nav><div><div class="row"><h2 id="titolo" style="margin:0;flex:1"></h2><a class="btn alt" href="index.html" target="_blank">Vedi il sito</a><button class="btn alt" id="esci">Esci</button></div>
+<div class="card" id="inizio" hidden><p>Il database è vuoto. Importa i contenuti del sito per poterli modificare.</p><button class="btn" id="importa">Importa i contenuti</button></div>
+<button class="btn" id="nuovo">+ Aggiungi</button><form id="form" class="card" hidden></form><div id="voci" style="margin-top:16px"></div></div></div></main>
+<p id="msg" role="status"></p>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="dati.js"></script><script src="admin.js"></script></body></html>
